@@ -1,0 +1,18 @@
+# sin cielo: la única luz sale de las esferas
+camara  0 1.8 6   0 0.6 0   34  0
+cielo   0.004 0.005 0.012   0.001 0.001 0.004
+
+material suelo   mate    0.45 0.45 0.48
+material calida  luz     7 4.5 2
+material fria    luz     1 2.5 6
+material blanco  mate    0.80 0.80 0.80
+material espejo  metal   0.90 0.90 0.90  0.05
+material vidrio  vidrio  1.5
+
+plano 0 suelo
+
+esfera -1.6  0.45  0.4   0.45  calida
+esfera  1.7  0.35  0.9   0.35  fria
+esfera  0    0.9  -0.4   0.9   espejo
+esfera -0.5  0.4   1.4   0.4   blanco
+esfera  0.8  0.4   1.6   0.4   vidrio
